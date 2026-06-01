@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "skills": {
+    "ASR": {
+      "source": "answerzhao/agent-skills",
+      "sourceType": "github",
+      "skillPath": "glm-skills/ASR/SKILL.md",
+      "computedHash": "57edae1d4bf0e3d5eac9af4f8e87afc736463bf2064946ce7fe0161ac48334d0"
+    },
+    "Stripe Payments": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "skillPath": "stripe-payments/SKILL.md",
+      "computedHash": "232fab240d1e5a1a238fcaf198b042e54b89f40dc0e747662f6648a18fcc4fce"
+    },
+    "VLM": {
+      "source": "answerzhao/agent-skills",
+      "sourceType": "github",
+      "skillPath": "glm-skills/VLM/SKILL.md",
+      "computedHash": "ed8a6c39da3faa788e6f3265b6698cd951210eb028f00f9a524d3a11e7d7094b"
+    },
+    "ai-image-generation": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "ai-image-generation/SKILL.md",
+      "computedHash": "765f5ce859b1943e948d4f747b768389d7a9f0c563d4e93f2a3231bc1a617944"
+    },
+    "ai-video-generation": {
+      "source": "agentspace-so/runcomfy-agent-skills",
+      "sourceType": "github",
+      "skillPath": "ai-video-generation/SKILL.md",
+      "computedHash": "e7a373961e0196280ecf1de3ddbfb10c5a74f3f5305cb2718284e6f06b1c7d65"
+    },
+    "chart-visualization": {
+      "source": "antvis/chart-visualization-skills",
+      "sourceType": "github",
+      "skillPath": "skills/chart-visualization/SKILL.md",
+      "computedHash": "537be883849c5357f74188b13cff05fbac46a084f74034f7821bd17dac31f7d5"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "computedHash": "9e1c8b3103f92fa8092568a44fe64858de7c5c9dc65ce4bea8f168080e889cfd"
+    },
+    "nextauth-authentication": {
+      "source": "mindrally/skills",
+      "sourceType": "github",
+      "skillPath": "nextauth-authentication/SKILL.md",
+      "computedHash": "d169826735a2241ac893ecc97985e8c1dd15944fd38e4ecf1ae57e85c01df2d6"
+    },
+    "prisma-orm-v7-skills": {
+      "source": "gocallum/nextjs16-agent-skills",
+      "sourceType": "github",
+      "skillPath": "skills/prisma-orm-v7-skills/SKILL.md",
+      "computedHash": "31ed4e62967e69619fe62e0f82890eb64ede7f3edd1fa5cac3ca8735d9735d48"
+    },
+    "shadcn-ui": {
+      "source": "giuseppe-trisciuoglio/developer-kit",
+      "sourceType": "github",
+      "skillPath": "plugins/developer-kit-typescript/skills/shadcn-ui/SKILL.md",
+      "computedHash": "a2c4e57faab8e31f3df91156edf2df1a5a7f6c242249b2d86ca11336c9183157"
+    },
+    "structured-logging-standardizer": {
+      "source": "patricio0312rev/skills",
+      "sourceType": "github",
+      "skillPath": "performance/structured-logging-standardizer/SKILL.md",
+      "computedHash": "9163b63f7ab2d89862ba337e84572b0e9162721910f8b8c7f575ef89dd08e3e7"
+    },
+    "tanstack-query": {
+      "source": "tanstack-skills/tanstack-skills",
+      "sourceType": "github",
+      "skillPath": "plugins/tanstack-query/skills/tanstack-query/SKILL.md",
+      "computedHash": "b8a0477cd4d7bf8fa54d27f8e64d82388402f0d502591db50a357df5b9995c75"
+    }
+  }
+}

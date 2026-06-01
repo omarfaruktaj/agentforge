@@ -1,0 +1,10 @@
+export type { ChatMessage, Conversation, AIProviderOption, ChatRequest, ChatResponse, StreamChunk } from "./types";
+export { AVAILABLE_MODELS, PROVIDER_LABELS } from "./types";
+export { sendMessageSchema, type SendMessageInput } from "./schemas/chat.schema";
+export { ChatService, chatService } from "./services/chat.service";
+export { ChatInterface } from "./components/chat-interface";
+export { ChatMessageBubble } from "./components/chat-message";
+export { ChatInput } from "./components/chat-input";
+export { ProviderSelect } from "./components/provider-select";
+export { useChat } from "./hooks/use-chat";
+export { useStreaming } from "./hooks/use-streaming";

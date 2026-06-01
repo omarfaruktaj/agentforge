@@ -1,0 +1,22 @@
+
+> agentforge@0.1.0 build
+> next build
+
+▲ Next.js 16.2.6 (Turbopack)
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 3.9s
+  Running TypeScript ...
+Failed to type check.
+
+./src/app/api/v1/users/route.ts:55:39
+Type error: Parameter 'user' implicitly has an 'any' type.
+
+  [90m53 |[0m     ]);
+  [90m54 |[0m
+[31m[1m>[0m [90m55 |[0m     [36mconst[0m formattedUsers = users.map((user) => ({
+  [90m   |[0m                                       [31m[1m^[0m
+  [90m56 |[0m       ...user,
+  [90m57 |[0m       roles: user.userRoles.map((ur) => ur.role.name),
+  [90m58 |[0m     }));
+Next.js build worker exited with code: 1 and signal: null
